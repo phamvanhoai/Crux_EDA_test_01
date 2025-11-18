@@ -417,9 +417,9 @@
     /* Tiêu đề lớn phía trên (override h2 mặc định bằng class) */
     .page-title {
         position: absolute;
-        top: 10vh;
+        top: 11vh;
         left: 8vw;
-        width: 70vw;
+        width: 73vw;
         font-family: Roboto, Arial, sans-serif;
         font-weight: 700;
         font-size: 2.2vh;

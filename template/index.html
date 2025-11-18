@@ -1,110 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta
-      name="viewport"
-      content="user-scalable=no, width=device-width, initial-scale=1, maximum-scale=1"
-    />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="format-detection" content="telephone=no" />
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon"> 
-    <link href="./css/main.css" type="text/css" rel="stylesheet" />
-  </head>
 
-  <body class="bg-white w-[100vw] h-[100vh]">
-    <main id="container" class="@container bg w-[100vw] h-[100vh] relative top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%]">
+<head>
+  <meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1, maximum-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+  <link href="./css/main.css" type="text/css" rel="stylesheet" />
+</head>
 
-          <div class="ghost"></div>
-      <!-- <div data-img="./images/product.png" class="absolute top-[50cqh] left-[50cqw] translate-x-[-50%] translate-y-[-50%]"><div/> -->
-      <!-- CODE HERE -->
-          <!-- CODE HERE -->
+<body class="bg-white w-[100vw] h-[100vh]">
+  <main id="container"
+    class="@container bg w-[100vw] h-[100vh] relative top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%]">
+
+    <div class="ghost"></div>
+    <!-- <div data-img="./images/product.png" class="absolute top-[50cqh] left-[50cqw] translate-x-[-50%] translate-y-[-50%]"><div/> -->
+    <!-- CODE HERE -->
+    <!-- CODE HERE -->
+
+    <!-- CODE HERE -->
 
     <!-- Tiêu đề chính -->
-    <h2 class="page-title">
-      Lorem Ipsum is simply dummy text of the printing and typesetting industry.
-      Lorem Ipsum has been the industry’s standard dummy text ever since the
-      1500s<sup>1</sup>
-    </h2>
+    <div class="page-title">
+      <span class="text-white">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+        Lorem Ipsum has been the industry’s standard dummy text ever since the
+        1500s<sup>1</sup>
+      </span>
+    </div>
 
-    <!-- 2 CARD CHÍNH -->
+    <!-- CARD TRÁI -->
     <div class="dose-card dose-card--left" data-img="./images/card.png">
       <div class="dose-card-inner">
-        <div class="dose-card-icon"></div>
-        <p>
+        <span class="dose-card-icon"></span>
+        <span>
           Lorem Ipsum is simply dummy text of the printing and typesetting
           industry.
-        </p>
+        </span>
       </div>
     </div>
 
+    <!-- CARD PHẢI -->
     <div class="dose-card dose-card--right" data-img="./images/card.png">
       <div class="dose-card-inner">
-        <div class="dose-card-icon"></div>
-        <p>
+        <span class="dose-card-icon"></span>
+        <span>
           Lorem Ipsum is simply dummy text of the printing and typesetting
           industry.
-        </p>
+        </span>
       </div>
     </div>
 
-    <!-- VÒNG TRÒN BÊN PHẢI -->
+    <!-- 3 VÒNG TRÒN BÊN PHẢI -->
     <div class="pill-group">
-      <div class="pill-item">Lorem</div>
-      <div class="pill-item">Ipsum</div>
-      <div class="pill-item">Simply</div>
+      <div class="pill-item"><span>Lorem</span></div>
+      <div class="pill-item"><span>Ipsum</span></div>
+      <div class="pill-item"><span>Simply</span></div>
     </div>
 
-    <!-- ĐOẠN TEXT DƯỚI CARD -->
-    <p class="body-copy">
-      Lorem Ipsum is simply dummy text of the printing and typesetting
-      industry. Lorem Ipsum has been the industry’s standard dummy text ever
-      since the 1500s
-    </p>
+    <!-- ĐOẠN TEXT DƯỚI HAI CARD -->
+    <div class="body-copy">
+      <span>
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+        Lorem Ipsum has been the industry’s standard dummy text ever since the
+        1500s
+      </span>
+    </div>
 
-    <!-- TAB LIỀU LƯỢNG 1–3 (trên thanh menu dưới) -->
+    <!-- TAB LIỀU LƯỢNG 1–3 -->
     <div class="dose-tabs">
-      <div class="dose-tab dose-tab--active">Liều lượng 1</div>
-      <div class="dose-tab">Liều lượng 2</div>
-      <div class="dose-tab">Liều lượng 3</div>
+      <div class="dose-tab dose-tab--active"><span>Liều lượng 1</span></div>
+      <div class="dose-tab"><span>Liều lượng 2</span></div>
+      <div class="dose-tab"><span>Liều lượng 3</span></div>
     </div>
-
-    <!-- (nếu cần chú thích cuối trang) -->
-    <!--
-    <div class="footnote">
-      <ol>
-        <li>Lorem Ipsum reference 1.</li>
-      </ol>
-    </div>
-    -->
 
     <!-- END CODE HERE -->
 
-       <!-- nav-bar -->
-      <div id="menu" class="absolute">
-        <div class="icon absolute">
-          <div class="logo-crux"></div>
-          <div class="bg-icon"><div class="icon-home active"></div></div>
-          <div class="bg-icon"><div id="ref" class="icon-ref"></div></div>
-          <div class="bg-icon"><div id="sitemap" class="icon-sitemap" onclick="window.goToSlide('6')"></div></div>
+    <!-- nav-bar -->
+    <div id="menu" class="absolute">
+      <div class="icon absolute">
+        <div class="logo-crux"></div>
+        <div class="bg-icon">
+          <div class="icon-home active"></div>
+        </div>
+        <div class="bg-icon">
+          <div id="ref" class="icon-ref"></div>
+        </div>
+        <div class="bg-icon">
+          <div id="sitemap" class="icon-sitemap" onclick="window.goToSlide('6')"></div>
         </div>
       </div>
+    </div>
 
-      <!-- pu-ref-here -->
-      <div class="ref-container">
-        <div class="ref-content">
-            <div class="title absolute green">Tài liệu tham khảo</div>
-            <ul>
-              <li>Behrman 2007</li>
-            </ul>
-            <div class="ref-close"></div>
-        </div>
+    <!-- pu-ref-here -->
+    <div class="ref-container">
+      <div class="ref-content">
+        <div class="title absolute green">Tài liệu tham khảo</div>
+        <ul>
+          <li>Behrman 2007</li>
+        </ul>
+        <div class="ref-close"></div>
       </div>
-    </main>
-    <script src="./global/js/jquery.min.js"></script>
-    <script src="./global/js/jquery.touchSwipe.min.js"></script>
-    <script src="./global/js/veeva-library.js"></script>
-    <script src="./global/js/global.js"></script>
-    <script src="./js/main.js"></script>
-  </body>
+    </div>
+  </main>
+  <script src="./global/js/jquery.min.js"></script>
+  <script src="./global/js/jquery.touchSwipe.min.js"></script>
+  <script src="./global/js/veeva-library.js"></script>
+  <script src="./global/js/global.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
 </html>
